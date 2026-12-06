@@ -5,25 +5,21 @@ Static failsafe archive for the NextXus Federation.
 ## Purpose
 
 This repository serves as a GitHub Pages-hosted mirror providing:
-- Navigation failsafe if primary Emergent-hosted domains experience outages
 - Static preservation of all Federation entry points
-- SSL-rot bypass documentation (legacy .nextxus.tech subdomains deprecated)
+- A record that the former Emergent-hosted sites are retired (Roger, 2026-12-06)
 
-## Active Domains
+## Federation Sites
 
-| Domain | Purpose | Status |
-|--------|---------|--------|
-| nextxus.org | Sovereign Library (14 guides + CERN audio) | LIVE |
-| next-xus.com | Commerce Gateway / Storefront | LIVE |
-| truth-gate-core.preview.emergentagent.com | Admin Throne | LIVE |
-| federation-hub-7.preview.emergentagent.com | Library Preview | LIVE |
+Only these four are used (Roger, 2026-12-06):
 
-## Deprecated (SSL Rot)
+| Site | Purpose |
+|------|---------|
+| [next-xus.net](https://next-xus.net/) | Federation hub |
+| [next-xus.org](https://next-xus.org/) | HumanCodex, Sovereign Library, the Core |
+| [next-xus.info](https://next-xus.info/) | Free satellites and guides |
+| [next-xus.biz](https://next-xus.biz/) | Federation Systems and store |
 
-| Domain | Replacement |
-|--------|-------------|
-| university.nextxus.tech | nextxus.org/university |
-| store.nextxus.tech | next-xus.com |
+The former Emergent-era sites and preview links are retired and no longer linked.
 
 ## Revenue Engine
 
